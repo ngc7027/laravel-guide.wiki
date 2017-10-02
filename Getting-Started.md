@@ -4,7 +4,7 @@ Install
 
 Create new project
 
-    laravel new {project-name}
+    laravel new <project-name>
 
 Serve development server
 
